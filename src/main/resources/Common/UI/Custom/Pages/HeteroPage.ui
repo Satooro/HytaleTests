@@ -1,0 +1,31 @@
+Group {
+    Anchor: (Width: 400, Height: 250);
+    Background: #1a1a2e(0.95);
+    LayoutMode: Top;
+    Padding: (Full: 20);
+
+    Label #Title {
+        Text: "Olá Mundo!";
+        Anchor: (Height: 40);
+        Style: (FontSize: 24, TextColor: #ffffff, Alignment: Center);
+    }
+
+    Label #Esquerda {
+        Text: "Texto na esquerda";
+        Anchor: (Height: 35);
+        Style: (FontSize: 24, TextColor: #ffffff);
+    }
+
+    Label #Esquerda {
+        Text: "Texto na esquerda";
+        Anchor: (Height: 35);
+        Style: (FontSize: 24, TextColor: #ffffff, Alignment: End);
+    }
+
+    Label #ClickParaFechar {
+        Text: "Pressione ESC para fechar";
+        Anchor: (Height: 35);
+        Style: (FontSize: 24, TextColor: #3d3d3d, Alignment: Center);
+    }
+
+}
